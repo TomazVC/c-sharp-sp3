@@ -1,0 +1,144 @@
+@page
+@model Operum.Web.Pages.Clientes.CreateModel
+@{
+    ViewData["Title"] = "Cadastrar Cliente";
+}
+
+<div class="row">
+    <div class="col-12">
+        <h2 class="text-operum mb-4">
+            <i class="fas fa-user-plus"></i> Cadastrar Novo Cliente
+        </h2>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <i class="fas fa-user"></i> Dados Pessoais
+                </h5>
+            </div>
+            <div class="card-body">
+                <form method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Cliente.Nome" class="form-label">Nome Completo</label>
+                                <input asp-for="Cliente.Nome" class="form-control" placeholder="Digite o nome completo" />
+                                <span asp-validation-for="Cliente.Nome" class="text-danger"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Cliente.Cpf" class="form-label">CPF</label>
+                                <input asp-for="Cliente.Cpf" class="form-control" placeholder="000.000.000-00" maxlength="14" />
+                                <span asp-validation-for="Cliente.Cpf" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Cliente.LiquidezDisponivel" class="form-label">Liquidez Disponível (R$)</label>
+                                <input asp-for="Cliente.LiquidezDisponivel" class="form-control" type="number" step="0.01" min="0" placeholder="0,00" />
+                                <span asp-validation-for="Cliente.LiquidezDisponivel" class="text-danger"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Cliente.Objetivo" class="form-label">Objetivo de Investimento</label>
+                                <select asp-for="Cliente.Objetivo" asp-items="Html.GetEnumSelectList<Objetivo>()" class="form-select">
+                                    <option value="">Selecione o objetivo</option>
+                                </select>
+                                <span asp-validation-for="Cliente.Objetivo" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Cliente.Perfil" class="form-label">Perfil do Investidor</label>
+                                <select asp-for="Cliente.Perfil" asp-items="Html.GetEnumSelectList<Perfil>()" class="form-select">
+                                    <option value="">Selecione o perfil</option>
+                                </select>
+                                <span asp-validation-for="Cliente.Perfil" class="text-danger"></span>
+                                <div class="form-text">
+                                    Você pode refinar o perfil depois através do diagnóstico de suitability.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex justify-content-between">
+                        <a asp-page="Index" class="btn btn-secondary">
+                            <i class="fas fa-arrow-left"></i> Voltar
+                        </a>
+                        <button type="submit" class="btn btn-operum">
+                            <i class="fas fa-save"></i> Cadastrar Cliente
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <i class="fas fa-info-circle"></i> Informações
+                </h5>
+            </div>
+            <div class="card-body">
+                <h6 class="text-operum">Perfis de Investidor</h6>
+                <ul class="list-unstyled">
+                    <li class="mb-2">
+                        <span class="badge bg-success">Conservador</span><br>
+                        <small>Prioriza segurança e preservação do capital</small>
+                    </li>
+                    <li class="mb-2">
+                        <span class="badge bg-warning text-dark">Moderado</span><br>
+                        <small>Equilibra segurança com potencial de crescimento</small>
+                    </li>
+                    <li class="mb-2">
+                        <span class="badge bg-danger">Agressivo</span><br>
+                        <small>Busca maior rentabilidade, aceita maior risco</small>
+                    </li>
+                </ul>
+                
+                <hr>
+                
+                <h6 class="text-operum">Próximos Passos</h6>
+                <ol class="small">
+                    <li>Cadastre o cliente</li>
+                    <li>Realize o diagnóstico de suitability</li>
+                    <li>Gere carteiras recomendadas</li>
+                    <li>Exporte relatórios detalhados</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Máscara para CPF
+        document.getElementById('Cliente_Cpf').addEventListener('input', function (e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length <= 11) {
+                value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                value = value.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+                e.target.value = value;
+            }
+        });
+    </script>
+}

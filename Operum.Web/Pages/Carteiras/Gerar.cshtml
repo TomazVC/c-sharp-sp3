@@ -1,0 +1,199 @@
+@page
+@model Operum.Web.Pages.Carteiras.GerarModel
+@{
+    ViewData["Title"] = "Gerar Carteiras";
+}
+
+<div class="row">
+    <div class="col-12">
+        <h2 class="text-operum mb-4">
+            <i class="fas fa-magic"></i> Gerar Carteiras Recomendadas
+        </h2>
+        
+        @if (Model.Cliente != null)
+        {
+            <div class="alert alert-info">
+                <h5><i class="fas fa-user"></i> @Model.Cliente.Nome</h5>
+                <p class="mb-1">
+                    <strong>CPF:</strong> @Model.Cliente.Cpf &nbsp; | &nbsp;
+                    <strong>Perfil:</strong> 
+                    <span class="badge badge-perfil-@Model.Cliente.Perfil.ToString().ToLower()">
+                        @Model.Cliente.Perfil
+                    </span> &nbsp; | &nbsp;
+                    <strong>Objetivo:</strong> @Model.Cliente.Objetivo &nbsp; | &nbsp;
+                    <strong>Liquidez:</strong> R$ @Model.Cliente.LiquidezDisponivel.ToString("N2")
+                </p>
+            </div>
+        }
+    </div>
+</div>
+
+@if (Model.CarteirasGeradas != null && Model.CarteirasGeradas.Any())
+{
+    <div class="row">
+        @foreach (var carteira in Model.CarteirasGeradas)
+        {
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-header bg-operum text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-briefcase"></i> @carteira.Nome
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <h6 class="text-operum">Composição da Carteira</h6>
+                        
+                        @foreach (var item in carteira.Itens.OrderByDescending(i => i.PesoPercentual))
+                        {
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <strong>@item.Ativo.Ticker</strong>
+                                        <br><small class="text-muted">@item.Ativo.Nome</small>
+                                    </div>
+                                    <div class="text-end">
+                                        <span class="badge bg-primary">@item.PesoPercentual.ToString("F1")%</span>
+                                    </div>
+                                </div>
+                                <div class="progress mt-1" style="height: 6px;">
+                                    <div class="progress-bar" role="progressbar" 
+                                         style="width: @item.PesoPercentual%" 
+                                         aria-valuenow="@item.PesoPercentual" 
+                                         aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <small class="text-muted">
+                                    @item.Ativo.Classe • Risco: @item.Ativo.Risco/100 • @item.Ativo.IndiceReferencia
+                                </small>
+                            </div>
+                        }
+                        
+                        @if (carteira.Recomendacao != null)
+                        {
+                            <div class="mt-3">
+                                <h6 class="text-operum">Justificativa</h6>
+                                <p class="small text-muted">
+                                    @carteira.Recomendacao.ExplicacaoResumida
+                                </p>
+                            </div>
+                        }
+                    </div>
+                    <div class="card-footer">
+                        <div class="btn-group w-100" role="group">
+                            <a asp-page="Details" asp-route-id="@carteira.Id" class="btn btn-outline-primary btn-sm">
+                                <i class="fas fa-eye"></i> Detalhes XAI
+                            </a>
+                            <a href="/api/export/carteiras/@(carteira.Id).json" class="btn btn-outline-success btn-sm" target="_blank">
+                                <i class="fas fa-download"></i> Exportar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+    
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="alert alert-success">
+                <h5 class="alert-heading">
+                    <i class="fas fa-check-circle"></i> Carteiras Geradas com Sucesso!
+                </h5>
+                <p>
+                    Foram criadas @Model.CarteirasGeradas.Count() carteiras personalizadas considerando o perfil 
+                    <strong>@Model.Cliente?.Perfil</strong> e objetivo <strong>@Model.Cliente?.Objetivo</strong> do cliente.
+                </p>
+                <hr>
+                <p class="mb-0">
+                    <strong>Próximos Passos:</strong>
+                    Analise as justificativas XAI de cada carteira e exporte os relatórios detalhados.
+                </p>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-body text-center">
+                    <i class="fas fa-magic fa-3x text-operum mb-3"></i>
+                    <h4>Pronto para Gerar Carteiras?</h4>
+                    
+                    @if (Model.Cliente != null)
+                    {
+                        <p>
+                            O sistema irá criar carteiras personalizadas para <strong>@Model.Cliente.Nome</strong> 
+                            baseadas no perfil <strong>@Model.Cliente.Perfil</strong> e objetivo <strong>@Model.Cliente.Objetivo</strong>.
+                        </p>
+                        
+                        <form method="post">
+                            <input type="hidden" asp-for="ClienteId" value="@Request.Query["clienteId"]" />
+                            <button type="submit" class="btn btn-operum btn-lg">
+                                <i class="fas fa-cogs"></i> Gerar Carteiras Recomendadas
+                            </button>
+                        </form>
+                    }
+                    else
+                    {
+                        <p>Selecione um cliente para gerar carteiras personalizadas.</p>
+                        <a asp-page="../Clientes/Index" class="btn btn-operum">
+                            <i class="fas fa-users"></i> Selecionar Cliente
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-info-circle"></i> Como Funciona
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <h6 class="text-operum">Motor de Recomendação</h6>
+                    <p class="small">
+                        O sistema analisará:
+                    </p>
+                    <ul class="small">
+                        <li><strong>Perfil do Cliente:</strong> Conservador, Moderado ou Agressivo</li>
+                        <li><strong>Objetivos:</strong> Curto, Médio ou Longo Prazo</li>
+                        <li><strong>Cenário Macro:</strong> SELIC, IPCA, Câmbio atuais</li>
+                        <li><strong>Liquidez:</strong> Necessidades de resgate</li>
+                    </ul>
+                    
+                    <h6 class="text-operum mt-3">Explicabilidade (XAI)</h6>
+                    <p class="small">
+                        Cada recomendação incluirá justificativas detalhadas sobre:
+                    </p>
+                    <ul class="small">
+                        <li>Por que cada ativo foi selecionado</li>
+                        <li>Como os pesos foram definidos</li>
+                        <li>Impacto do cenário macroeconômico</li>
+                        <li>Adequação ao perfil e objetivos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<style>
+    .bg-operum {
+        background-color: #0066cc !important;
+    }
+    .badge-perfil-conservador {
+        background-color: #28a745;
+        color: white;
+    }
+    .badge-perfil-moderado {
+        background-color: #ffc107;
+        color: black;
+    }
+    .badge-perfil-agressivo {
+        background-color: #dc3545;
+        color: white;
+    }
+</style>

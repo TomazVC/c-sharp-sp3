@@ -1,0 +1,12 @@
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\obj\Debug\net9.0\Operum.Domain.csproj.AssemblyReference.cache
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\obj\Debug\net9.0\Operum.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\obj\Debug\net9.0\Operum.Domain.AssemblyInfoInputs.cache
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\obj\Debug\net9.0\Operum.Domain.AssemblyInfo.cs
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\obj\Debug\net9.0\Operum.Domain.csproj.CoreCompileInputs.cache
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\bin\Debug\net9.0\Operum.Domain.deps.json
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\bin\Debug\net9.0\Operum.Domain.dll
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\bin\Debug\net9.0\Operum.Domain.pdb
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\obj\Debug\net9.0\Operum.Domain.dll
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\obj\Debug\net9.0\refint\Operum.Domain.dll
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\obj\Debug\net9.0\Operum.Domain.pdb
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Domain\obj\Debug\net9.0\ref\Operum.Domain.dll

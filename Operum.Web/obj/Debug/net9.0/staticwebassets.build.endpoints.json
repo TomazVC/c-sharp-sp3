@@ -1,0 +1,1496 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "exemplos/ativos-novos.json",
+      "AssetFile": "exemplos/ativos-novos.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.005464480874"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.json",
+      "AssetFile": "exemplos/ativos-novos.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "344"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.json.gz",
+      "AssetFile": "exemplos/ativos-novos.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.zxnvq3dsvs.json",
+      "AssetFile": "exemplos/ativos-novos.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.005464480874"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zxnvq3dsvs"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos-novos.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.zxnvq3dsvs.json",
+      "AssetFile": "exemplos/ativos-novos.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "344"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zxnvq3dsvs"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos-novos.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.zxnvq3dsvs.json.gz",
+      "AssetFile": "exemplos/ativos-novos.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zxnvq3dsvs"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos-novos.json.gz"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.7oqnt2qsuu.json",
+      "AssetFile": "exemplos/ativos.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003246753247"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "307"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7oqnt2qsuu"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.7oqnt2qsuu.json",
+      "AssetFile": "exemplos/ativos.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1033"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7oqnt2qsuu"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.7oqnt2qsuu.json.gz",
+      "AssetFile": "exemplos/ativos.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "307"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7oqnt2qsuu"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos.json.gz"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.json",
+      "AssetFile": "exemplos/ativos.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003246753247"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "307"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.json",
+      "AssetFile": "exemplos/ativos.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1033"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.json.gz",
+      "AssetFile": "exemplos/ativos.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "307"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.db7i5pdspc.json",
+      "AssetFile": "exemplos/cliente-teste.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007874015748"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "db7i5pdspc"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/cliente-teste.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.db7i5pdspc.json",
+      "AssetFile": "exemplos/cliente-teste.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "129"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "db7i5pdspc"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/cliente-teste.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.db7i5pdspc.json.gz",
+      "AssetFile": "exemplos/cliente-teste.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "db7i5pdspc"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/cliente-teste.json.gz"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.json",
+      "AssetFile": "exemplos/cliente-teste.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007874015748"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.json",
+      "AssetFile": "exemplos/cliente-teste.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "129"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.json.gz",
+      "AssetFile": "exemplos/cliente-teste.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.7hhgfnry17.json",
+      "AssetFile": "exemplos/diagnostico-teste.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004878048780"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7hhgfnry17"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/diagnostico-teste.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.7hhgfnry17.json",
+      "AssetFile": "exemplos/diagnostico-teste.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "274"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7hhgfnry17"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/diagnostico-teste.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.7hhgfnry17.json.gz",
+      "AssetFile": "exemplos/diagnostico-teste.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7hhgfnry17"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/diagnostico-teste.json.gz"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.json",
+      "AssetFile": "exemplos/diagnostico-teste.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004878048780"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.json",
+      "AssetFile": "exemplos/diagnostico-teste.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "274"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.json.gz",
+      "AssetFile": "exemplos/diagnostico-teste.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.1xax62v0zk.json",
+      "AssetFile": "exemplos/macro.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004310344828"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1xax62v0zk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/macro.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.1xax62v0zk.json",
+      "AssetFile": "exemplos/macro.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "353"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1xax62v0zk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/macro.json"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.1xax62v0zk.json.gz",
+      "AssetFile": "exemplos/macro.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1xax62v0zk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84="
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/macro.json.gz"
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.json",
+      "AssetFile": "exemplos/macro.json.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004310344828"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.json",
+      "AssetFile": "exemplos/macro.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "353"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.json.gz",
+      "AssetFile": "exemplos/macro.json.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84="
+        }
+      ]
+    }
+  ]
+}

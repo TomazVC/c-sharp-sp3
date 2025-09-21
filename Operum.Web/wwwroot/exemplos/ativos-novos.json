@@ -1,0 +1,18 @@
+[
+  {
+    "ticker": "NOVO1",
+    "nome": "Novo Ativo 1",
+    "classe": "RendaFixa",
+    "risco": 15,
+    "liquidezDias": 2,
+    "indiceReferencia": "CDI"
+  },
+  {
+    "ticker": "NOVO2",
+    "nome": "Novo Ativo 2",
+    "classe": "RendaVariavel",
+    "risco": 65,
+    "liquidezDias": 0,
+    "indiceReferencia": "IBOVESPA"
+  }
+]

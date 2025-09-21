@@ -1,0 +1,64 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/ativos-novos.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\ativos-novos.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"344"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\u0022"},{"Name":"Last-Modified","Value":"Fri, 19 Sep 2025 01:29:06 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/ativos-novos.zxnvq3dsvs.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\ativos-novos.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"zxnvq3dsvs"},{"Name":"integrity","Value":"sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="},{"Name":"label","Value":"_content/Operum.Web/exemplos/ativos-novos.json"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"344"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\u0022"},{"Name":"Last-Modified","Value":"Fri, 19 Sep 2025 01:29:06 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/ativos.7oqnt2qsuu.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\ativos.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7oqnt2qsuu"},{"Name":"integrity","Value":"sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="},{"Name":"label","Value":"_content/Operum.Web/exemplos/ativos.json"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1033"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\u0022"},{"Name":"Last-Modified","Value":"Wed, 17 Sep 2025 18:02:49 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/ativos.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\ativos.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1033"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\u0022"},{"Name":"Last-Modified","Value":"Wed, 17 Sep 2025 18:02:49 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/cliente-teste.db7i5pdspc.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\cliente-teste.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"db7i5pdspc"},{"Name":"integrity","Value":"sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="},{"Name":"label","Value":"_content/Operum.Web/exemplos/cliente-teste.json"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"129"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\u0022"},{"Name":"Last-Modified","Value":"Fri, 19 Sep 2025 01:14:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/cliente-teste.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\cliente-teste.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"129"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\u0022"},{"Name":"Last-Modified","Value":"Fri, 19 Sep 2025 01:14:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/diagnostico-teste.7hhgfnry17.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\diagnostico-teste.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7hhgfnry17"},{"Name":"integrity","Value":"sha256-exeJHHKiFORI36NDWLRhImBnx788\u002B\u002Bz\u002BsNmMvUG7lE4="},{"Name":"label","Value":"_content/Operum.Web/exemplos/diagnostico-teste.json"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"274"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022exeJHHKiFORI36NDWLRhImBnx788\u002B\u002Bz\u002BsNmMvUG7lE4=\u0022"},{"Name":"Last-Modified","Value":"Fri, 19 Sep 2025 01:14:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/diagnostico-teste.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\diagnostico-teste.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-exeJHHKiFORI36NDWLRhImBnx788\u002B\u002Bz\u002BsNmMvUG7lE4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"274"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022exeJHHKiFORI36NDWLRhImBnx788\u002B\u002Bz\u002BsNmMvUG7lE4=\u0022"},{"Name":"Last-Modified","Value":"Fri, 19 Sep 2025 01:14:30 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/macro.1xax62v0zk.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\macro.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"1xax62v0zk"},{"Name":"integrity","Value":"sha256-e0xzj\u002BkXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="},{"Name":"label","Value":"_content/Operum.Web/exemplos/macro.json"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"353"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022e0xzj\u002BkXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\u0022"},{"Name":"Last-Modified","Value":"Wed, 17 Sep 2025 18:02:49 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Operum.Web/exemplos/macro.json">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exemplos\macro.json'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-e0xzj\u002BkXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"353"},{"Name":"Content-Type","Value":"application/json"},{"Name":"ETag","Value":"\u0022e0xzj\u002BkXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\u0022"},{"Name":"Last-Modified","Value":"Wed, 17 Sep 2025 18:02:49 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

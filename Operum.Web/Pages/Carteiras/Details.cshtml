@@ -1,0 +1,213 @@
+@page "{id:guid}"
+@model Operum.Web.Pages.Carteiras.DetailsModel
+@{
+    ViewData["Title"] = "Detalhes da Carteira";
+}
+
+@if (Model.Carteira != null)
+{
+    <div class="row">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="text-operum">
+                    <i class="fas fa-briefcase"></i> @Model.Carteira.Nome
+                </h2>
+                <div>
+                    <a href="/api/export/carteiras/@(Model.Carteira.Id).json" class="btn btn-success" target="_blank">
+                        <i class="fas fa-download"></i> Exportar JSON
+                    </a>
+                    <a href="/api/export/carteiras/@(Model.Carteira.Id).txt" class="btn btn-info" target="_blank">
+                        <i class="fas fa-file-text"></i> Exportar TXT
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-user"></i> Informações do Cliente
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Nome:</strong> @Model.Carteira.Cliente.Nome</p>
+                    <p><strong>CPF:</strong> @Model.Carteira.Cliente.Cpf</p>
+                    <p>
+                        <strong>Perfil:</strong> 
+                        <span class="badge badge-perfil-@Model.Carteira.Cliente.Perfil.ToString().ToLower()">
+                            @Model.Carteira.Cliente.Perfil
+                        </span>
+                    </p>
+                    <p><strong>Objetivo:</strong> @Model.Carteira.Cliente.Objetivo</p>
+                    <p><strong>Liquidez:</strong> R$ @Model.Carteira.Cliente.LiquidezDisponivel.ToString("N2")</p>
+                </div>
+            </div>
+
+            <div class="card mt-3">
+                <div class="card-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-chart-pie"></i> Resumo por Classe
+                    </h5>
+                </div>
+                <div class="card-body">
+                    @{
+                        var grupos = Model.Carteira.Itens.GroupBy(i => i.Ativo.Classe);
+                    }
+                    @foreach (var grupo in grupos.OrderByDescending(g => g.Sum(i => i.PesoPercentual)))
+                    {
+                        var peso = grupo.Sum(i => i.PesoPercentual);
+                        <div class="mb-2">
+                            <div class="d-flex justify-content-between">
+                                <span>@grupo.Key</span>
+                                <strong>@peso.ToString("F1")%</strong>
+                            </div>
+                            <div class="progress" style="height: 8px;">
+                                <div class="progress-bar" role="progressbar" 
+                                     style="width: @peso%" 
+                                     aria-valuenow="@peso" 
+                                     aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-list"></i> Composição Detalhada
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Ticker</th>
+                                    <th>Nome</th>
+                                    <th>Classe</th>
+                                    <th>Risco</th>
+                                    <th>Liquidez</th>
+                                    <th>Índice</th>
+                                    <th class="text-end">Peso %</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.Carteira.Itens.OrderByDescending(i => i.PesoPercentual))
+                                {
+                                    <tr>
+                                        <td><strong>@item.Ativo.Ticker</strong></td>
+                                        <td>@item.Ativo.Nome</td>
+                                        <td>
+                                            <span class="badge bg-secondary">@item.Ativo.Classe</span>
+                                        </td>
+                                        <td>
+                                            <span class="badge bg-@(item.Ativo.Risco <= 30 ? "success" : item.Ativo.Risco <= 70 ? "warning" : "danger")">
+                                                @item.Ativo.Risco/100
+                                            </span>
+                                        </td>
+                                        <td>@item.Ativo.LiquidezDias dias</td>
+                                        <td>@item.Ativo.IndiceReferencia</td>
+                                        <td class="text-end">
+                                            <strong>@item.PesoPercentual.ToString("F2")%</strong>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                            <tfoot>
+                                <tr class="table-light">
+                                    <td colspan="6"><strong>Total</strong></td>
+                                    <td class="text-end">
+                                        <strong>@Model.Carteira.Itens.Sum(i => i.PesoPercentual).ToString("F2")%</strong>
+                                    </td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            @if (Model.Carteira.Recomendacao != null)
+            {
+                <div class="card mt-3">
+                    <div class="card-header">
+                        <h5 class="mb-0">
+                            <i class="fas fa-brain"></i> Explicação XAI (Inteligência Artificial Explicável)
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <h6 class="text-operum">Justificativa Resumida</h6>
+                        <p class="mb-3">@Model.Carteira.Recomendacao.ExplicacaoResumida</p>
+                        
+                        <h6 class="text-operum">Explicação Detalhada</h6>
+                        <div class="explanation-text">
+                            @foreach (var linha in Model.Carteira.Recomendacao.ExplicacaoDetalhada.Split('\n'))
+                            {
+                                @if (!string.IsNullOrWhiteSpace(linha))
+                                {
+                                    @if (linha.StartsWith("==="))
+                                    {
+                                        <h6 class="text-operum mt-3 mb-2">@linha.Replace("===", "").Trim()</h6>
+                                    }
+                                    else if (linha.StartsWith("- "))
+                                    {
+                                        <p class="mb-1"><i class="fas fa-check text-success"></i> @linha.Substring(2)</p>
+                                    }
+                                    else
+                                    {
+                                        <p class="mb-2">@linha</p>
+                                    }
+                                }
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+
+    <div class="row mt-3">
+        <div class="col-12">
+            <div class="d-flex justify-content-between">
+                <a asp-page="Index" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Voltar para Carteiras
+                </a>
+                <div>
+                    <a asp-page="Gerar" asp-route-clienteId="@Model.Carteira.ClienteId" class="btn btn-operum">
+                        <i class="fas fa-plus"></i> Gerar Novas Carteiras
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<style>
+    .badge-perfil-conservador {
+        background-color: #28a745;
+        color: white;
+    }
+    .badge-perfil-moderado {
+        background-color: #ffc107;
+        color: black;
+    }
+    .badge-perfil-agressivo {
+        background-color: #dc3545;
+        color: white;
+    }
+    
+    .explanation-text {
+        background-color: #f8f9fa;
+        padding: 1rem;
+        border-radius: 0.375rem;
+        font-family: 'Courier New', monospace;
+        font-size: 0.9rem;
+        line-height: 1.4;
+        white-space: pre-line;
+    }
+</style>

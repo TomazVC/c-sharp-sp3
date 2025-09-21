@@ -1,0 +1,50 @@
+[
+  {
+    "ticker": "CDBXP",
+    "nome": "CDB Pós CDI XP",
+    "classe": "RendaFixa",
+    "risco": 10,
+    "liquidezDias": 1,
+    "indiceReferencia": "CDI"
+  },
+  {
+    "ticker": "IPCA2035",
+    "nome": "Tesouro IPCA+ 2035",
+    "classe": "RendaFixa",
+    "risco": 20,
+    "liquidezDias": 1,
+    "indiceReferencia": "IPCA"
+  },
+  {
+    "ticker": "PETR4",
+    "nome": "Petrobras ON",
+    "classe": "RendaVariavel",
+    "risco": 70,
+    "liquidezDias": 0,
+    "indiceReferencia": "IBOVESPA"
+  },
+  {
+    "ticker": "VALE3",
+    "nome": "Vale ON",
+    "classe": "RendaVariavel",
+    "risco": 75,
+    "liquidezDias": 0,
+    "indiceReferencia": "IBOVESPA"
+  },
+  {
+    "ticker": "BOVA11",
+    "nome": "iShares Ibovespa",
+    "classe": "Fundo",
+    "risco": 65,
+    "liquidezDias": 0,
+    "indiceReferencia": "IBOVESPA"
+  },
+  {
+    "ticker": "HASH11",
+    "nome": "ETF Nasdaq",
+    "classe": "Internacional",
+    "risco": 80,
+    "liquidezDias": 0,
+    "indiceReferencia": "NASDAQ"
+  }
+]

@@ -1,0 +1,17 @@
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\bin\Debug\net9.0\Operum.Infrastructure.deps.json
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\bin\Debug\net9.0\Operum.Infrastructure.runtimeconfig.json
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\bin\Debug\net9.0\Operum.Infrastructure.dll
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\bin\Debug\net9.0\Operum.Infrastructure.pdb
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\bin\Debug\net9.0\Operum.Domain.dll
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\bin\Debug\net9.0\Operum.Domain.pdb
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\Operum.Infrastructure.csproj.AssemblyReference.cache
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\Operum.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\Operum.Infrastructure.AssemblyInfoInputs.cache
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\Operum.Infrastructure.AssemblyInfo.cs
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\Operum.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\Operum.I.33DAD5AA.Up2Date
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\Operum.Infrastructure.dll
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\refint\Operum.Infrastructure.dll
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\Operum.Infrastructure.pdb
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\Operum.Infrastructure.genruntimeconfig.cache
+D:\Personal\Estudos\Fiap\Aulas\3-ano\1 - challenge\1-sp3\c-sharp-sp3\Operum.Infrastructure\obj\Debug\net9.0\ref\Operum.Infrastructure.dll

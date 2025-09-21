@@ -1,0 +1,161 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="row">
+    <div class="col-12">
+        <div class="jumbotron bg-light p-5 rounded-3 mb-4">
+            <div class="container-fluid py-5">
+                <h1 class="display-5 fw-bold text-operum">
+                    <i class="fas fa-chart-line"></i> Operum
+                </h1>
+                <p class="col-md-8 fs-4">
+                    Sistema inteligente de recomendação de carteiras de investimento com explicabilidade (XAI) 
+                    e conformidade com LGPD.
+                </p>
+                <a class="btn btn-operum btn-lg" asp-page="/Clientes/Create" role="button">
+                    <i class="fas fa-user-plus"></i> Começar Agora
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-users fa-3x text-operum mb-3"></i>
+                <h5 class="card-title">Gestão de Clientes</h5>
+                <p class="card-text">
+                    Cadastre clientes e realize diagnóstico de suitability para determinar perfil e objetivos de investimento.
+                </p>
+                <a asp-page="/Clientes/Index" class="btn btn-outline-primary">
+                    <i class="fas fa-arrow-right"></i> Gerenciar Clientes
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-coins fa-3x text-operum mb-3"></i>
+                <h5 class="card-title">Universo de Ativos</h5>
+                <p class="card-text">
+                    Gerencie o universo de ativos disponíveis com classificação por risco, liquidez e classe.
+                </p>
+                <a asp-page="/Ativos/Index" class="btn btn-outline-primary">
+                    <i class="fas fa-arrow-right"></i> Ver Ativos
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-briefcase fa-3x text-operum mb-3"></i>
+                <h5 class="card-title">Carteiras Inteligentes</h5>
+                <p class="card-text">
+                    Gere carteiras personalizadas com motor de recomendação e explicações detalhadas (XAI).
+                </p>
+                <a asp-page="/Carteiras/Index" class="btn btn-outline-primary">
+                    <i class="fas fa-arrow-right"></i> Criar Carteiras
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-12">
+        <h3 class="text-operum mb-3">
+            <i class="fas fa-chart-bar"></i> Status do Sistema
+        </h3>
+        
+        <div class="row">
+            <div class="col-md-3">
+                <div class="card bg-primary text-white">
+                    <div class="card-body text-center">
+                        <h4>@Model.TotalClientes</h4>
+                        <p class="mb-0">Clientes Cadastrados</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="card bg-success text-white">
+                    <div class="card-body text-center">
+                        <h4>@Model.TotalAtivos</h4>
+                        <p class="mb-0">Ativos Disponíveis</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="card bg-info text-white">
+                    <div class="card-body text-center">
+                        <h4>@Model.TotalCarteiras</h4>
+                        <p class="mb-0">Carteiras Criadas</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="card bg-warning text-white">
+                    <div class="card-body text-center">
+                        <h4>@(Model.UltimaMacro?.Selic.ToString("F2") ?? "N/A")%</h4>
+                        <p class="mb-0">Taxa SELIC Atual</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-12">
+        <h3 class="text-operum mb-3">
+            <i class="fas fa-info-circle"></i> Características do Sistema
+        </h3>
+        
+        <div class="row">
+            <div class="col-md-6">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">
+                        <i class="fas fa-check text-success"></i> 
+                        <strong>Motor de Recomendação:</strong> Algoritmo que considera perfil, objetivo e cenário macroeconômico
+                    </li>
+                    <li class="list-group-item">
+                        <i class="fas fa-check text-success"></i> 
+                        <strong>Explicabilidade (XAI):</strong> Justificativas detalhadas para cada recomendação
+                    </li>
+                    <li class="list-group-item">
+                        <i class="fas fa-check text-success"></i> 
+                        <strong>Diagnóstico de Suitability:</strong> Questionário para determinar perfil do investidor
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="col-md-6">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">
+                        <i class="fas fa-check text-success"></i> 
+                        <strong>Import/Export:</strong> Importação de ativos e exportação de carteiras (JSON/TXT)
+                    </li>
+                    <li class="list-group-item">
+                        <i class="fas fa-check text-success"></i> 
+                        <strong>API REST:</strong> Endpoints completos documentados com Swagger
+                    </li>
+                    <li class="list-group-item">
+                        <i class="fas fa-check text-success"></i> 
+                        <strong>Conformidade LGPD:</strong> Tratamento seguro e mínimo de dados pessoais
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>

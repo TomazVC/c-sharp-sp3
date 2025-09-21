@@ -1,0 +1,16 @@
+[
+  {
+    "dataRef": "2025-09-01",
+    "selic": 10.75,
+    "ipca": 4.62,
+    "cambio": 5.42,
+    "observacao": "Cenário base para demonstração - SELIC em 10,75%, IPCA em 4,62%"
+  },
+  {
+    "dataRef": "2025-08-01",
+    "selic": 10.50,
+    "ipca": 4.50,
+    "cambio": 5.35,
+    "observacao": "Dados históricos do mês anterior"
+  }
+]

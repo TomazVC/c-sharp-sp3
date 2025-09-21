@@ -1,0 +1,10 @@
+[
+  {
+    "ticker": "TESTE1",
+    "nome": "Ativo Teste 1",
+    "classe": "RendaFixa",
+    "risco": 10,
+    "liquidezDias": 1,
+    "indiceReferencia": "CDI"
+  }
+]

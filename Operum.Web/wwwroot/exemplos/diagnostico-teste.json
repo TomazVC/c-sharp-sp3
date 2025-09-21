@@ -1,0 +1,10 @@
+{
+  "idadeInvestidor": 35,
+  "rendaMensal": 8000.00,
+  "patrimonioTotal": 200000.00,
+  "experienciaInvestimentos": 3,
+  "toleranciaRisco": 3,
+  "horizonteTemporal": 10,
+  "temReservaMergencia": true,
+  "objetivosFinanceiros": "Aposentadoria e compra de imóvel"
+}

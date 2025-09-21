@@ -1,0 +1,1722 @@
+{
+  "Version": 1,
+  "Hash": "i90vrtd2mzZVfLqtNcd9129J2iu1YR7YVC2ZJNEKnjE=",
+  "Source": "Operum.Web",
+  "BasePath": "_content/Operum.Web",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Operum.Web\\wwwroot",
+      "Source": "Operum.Web",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\",
+      "BasePath": "_content/Operum.Web",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\1vjmohye7o-db7i5pdspc.gz",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/cliente-teste#[.{fingerprint=db7i5pdspc}]?.json.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\cliente-teste.json",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "9hwtm78ncy",
+      "Integrity": "rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\cliente-teste.json"
+    },
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\4asajcpqxf-7hhgfnry17.gz",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/diagnostico-teste#[.{fingerprint=7hhgfnry17}]?.json.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\diagnostico-teste.json",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "7225hmlwmk",
+      "Integrity": "r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\diagnostico-teste.json"
+    },
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\8x3csky8ku-7oqnt2qsuu.gz",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/ativos#[.{fingerprint=7oqnt2qsuu}]?.json.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos.json",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "h5d42w3dc3",
+      "Integrity": "a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos.json"
+    },
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\qls4iwqjy1-1xax62v0zk.gz",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/macro#[.{fingerprint=1xax62v0zk}]?.json.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\macro.json",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "1jubcn6kyw",
+      "Integrity": "TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\macro.json"
+    },
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\y9bg8m4pet-zxnvq3dsvs.gz",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/ativos-novos#[.{fingerprint=zxnvq3dsvs}]?.json.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos-novos.json",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "5jzz8fxgo1",
+      "Integrity": "X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos-novos.json"
+    },
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos-novos.json",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/ativos-novos#[.{fingerprint}]?.json",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zxnvq3dsvs",
+      "Integrity": "CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\exemplos\\ativos-novos.json"
+    },
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos.json",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/ativos#[.{fingerprint}]?.json",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7oqnt2qsuu",
+      "Integrity": "xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\exemplos\\ativos.json"
+    },
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\cliente-teste.json",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/cliente-teste#[.{fingerprint}]?.json",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "db7i5pdspc",
+      "Integrity": "dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\exemplos\\cliente-teste.json"
+    },
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\diagnostico-teste.json",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/diagnostico-teste#[.{fingerprint}]?.json",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7hhgfnry17",
+      "Integrity": "exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\exemplos\\diagnostico-teste.json"
+    },
+    {
+      "Identity": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\macro.json",
+      "SourceId": "Operum.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\",
+      "BasePath": "_content/Operum.Web",
+      "RelativePath": "exemplos/macro#[.{fingerprint}]?.json",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1xax62v0zk",
+      "Integrity": "e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\exemplos\\macro.json"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "exemplos/ativos-novos.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\y9bg8m4pet-zxnvq3dsvs.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.005464480874"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "182"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos-novos.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "344"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\y9bg8m4pet-zxnvq3dsvs.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.zxnvq3dsvs.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\y9bg8m4pet-zxnvq3dsvs.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.005464480874"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "182"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zxnvq3dsvs"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos-novos.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.zxnvq3dsvs.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos-novos.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "344"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zxnvq3dsvs"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos-novos.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CV8tEyncHlfIxqH1p06TlS8h419htpjwgaYgK8tG29Q="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos-novos.zxnvq3dsvs.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\y9bg8m4pet-zxnvq3dsvs.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:29:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zxnvq3dsvs"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos-novos.json.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-X60IAnv3me7TlxG8JheGeZHawPkuDPWWC2aSOBhVVdw="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.7oqnt2qsuu.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\8x3csky8ku-7oqnt2qsuu.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003246753247"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "307"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7oqnt2qsuu"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.7oqnt2qsuu.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1033"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7oqnt2qsuu"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.7oqnt2qsuu.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\8x3csky8ku-7oqnt2qsuu.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "307"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7oqnt2qsuu"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/ativos.json.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\8x3csky8ku-7oqnt2qsuu.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003246753247"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "307"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\ativos.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1033"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xwuqgAYn85csf8KucNAfffaQjya927jPp1pj082esdU="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/ativos.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\8x3csky8ku-7oqnt2qsuu.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "307"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-a7KmcKQPD6/eNhJSGtjwtrHSzscxUlV5vcU8GMel0qY="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.db7i5pdspc.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\1vjmohye7o-db7i5pdspc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007874015748"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "db7i5pdspc"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/cliente-teste.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.db7i5pdspc.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\cliente-teste.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "129"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "db7i5pdspc"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/cliente-teste.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.db7i5pdspc.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\1vjmohye7o-db7i5pdspc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "db7i5pdspc"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/cliente-teste.json.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\1vjmohye7o-db7i5pdspc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.007874015748"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\cliente-teste.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "129"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dxEt0aJOwNXhLtjcLkzfjv3Xj3eW9kKRPZFerXWiw78="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/cliente-teste.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\1vjmohye7o-db7i5pdspc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rdtnZjvN1NRl4fMIkeuffCu4IncobD7hRPKPK4gypok="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.7hhgfnry17.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\4asajcpqxf-7hhgfnry17.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004878048780"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7hhgfnry17"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/diagnostico-teste.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.7hhgfnry17.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\diagnostico-teste.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "274"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7hhgfnry17"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/diagnostico-teste.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.7hhgfnry17.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\4asajcpqxf-7hhgfnry17.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7hhgfnry17"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/diagnostico-teste.json.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\4asajcpqxf-7hhgfnry17.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004878048780"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\diagnostico-teste.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "274"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-exeJHHKiFORI36NDWLRhImBnx788++z+sNmMvUG7lE4="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/diagnostico-teste.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\4asajcpqxf-7hhgfnry17.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 01:14:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-r7L7eUal2KJD1yKyYbXHqoqyN67leKBizdBhvgXfEOM="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.1xax62v0zk.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\qls4iwqjy1-1xax62v0zk.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004310344828"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "231"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1xax62v0zk"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/macro.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.1xax62v0zk.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\macro.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "353"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1xax62v0zk"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/macro.json"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.1xax62v0zk.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\qls4iwqjy1-1xax62v0zk.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1xax62v0zk"
+        },
+        {
+          "Name": "label",
+          "Value": "exemplos/macro.json.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\qls4iwqjy1-1xax62v0zk.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004310344828"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "231"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.json",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\wwwroot\\exemplos\\macro.json",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "353"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-e0xzj+kXH3HK2gLnswj1YgMUpHPZhmljPQhEJaz7XB0="
+        }
+      ]
+    },
+    {
+      "Route": "exemplos/macro.json.gz",
+      "AssetFile": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Web\\obj\\Debug\\net9.0\\compressed\\qls4iwqjy1-1xax62v0zk.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/json"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 18:02:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TRdKJBbvV5ok0QAnwjqELZ8HYzRoV2rxXMY/NnXZk84="
+        }
+      ]
+    }
+  ]
+}

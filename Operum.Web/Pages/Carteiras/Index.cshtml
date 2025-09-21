@@ -1,0 +1,178 @@
+@page
+@model Operum.Web.Pages.Carteiras.IndexModel
+@{
+    ViewData["Title"] = "Carteiras";
+}
+
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="text-operum">
+                <i class="fas fa-briefcase"></i> Gestão de Carteiras
+            </h2>
+            <div>
+                <a asp-page="../Clientes/Index" class="btn btn-outline-primary">
+                    <i class="fas fa-user-plus"></i> Selecionar Cliente
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.Carteiras.Any())
+{
+    <div class="row">
+        @foreach (var carteira in Model.Carteiras)
+        {
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <i class="fas fa-briefcase"></i> @carteira.Nome
+                        </h5>
+                        <p class="card-text">
+                            <strong>Cliente:</strong> @carteira.Cliente.Nome
+                            <br><small class="text-muted">CPF: @carteira.Cliente.Cpf</small>
+                        </p>
+                        
+                        <div class="mb-2">
+                            <span class="badge bg-info">
+                                @carteira.Itens.Count itens
+                            </span>
+                        </div>
+                        
+                        <p class="card-text small">
+                            <strong>Composição:</strong>
+                            <br>
+                            @{
+                                var grupos = carteira.Itens.GroupBy(i => i.Ativo.Classe);
+                            }
+                            @foreach (var grupo in grupos)
+                            {
+                                var peso = grupo.Sum(i => i.PesoPercentual);
+                                <span class="badge bg-secondary me-1">@grupo.Key: @peso.ToString("F1")%</span>
+                            }
+                        </p>
+                        
+                        <div class="btn-group w-100" role="group">
+                            <a asp-page="Details" asp-route-id="@carteira.Id" class="btn btn-outline-primary btn-sm">
+                                <i class="fas fa-eye"></i> Ver
+                            </a>
+                            <a href="/api/export/carteiras/@(carteira.Id).json" class="btn btn-outline-success btn-sm" target="_blank">
+                                <i class="fas fa-download"></i> JSON
+                            </a>
+                            <a href="/api/export/carteiras/@(carteira.Id).txt" class="btn btn-outline-info btn-sm" target="_blank">
+                                <i class="fas fa-file-text"></i> TXT
+                            </a>
+                        </div>
+                        <div class="mt-2">
+                            <button type="button" class="btn btn-outline-danger btn-sm w-100" 
+                                    onclick="deletarCarteira('@carteira.Id', '@carteira.Nome')">
+                                <i class="fas fa-trash"></i> Deletar Carteira
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-footer text-muted">
+                        <small>Criada em @carteira.DataCriacao.ToString("dd/MM/yyyy HH:mm")</small>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+else
+{
+    <div class="row">
+        <div class="col-12">
+            <div class="alert alert-info text-center">
+                <i class="fas fa-info-circle fa-2x mb-3"></i>
+                <h4>Nenhuma carteira encontrada</h4>
+                <p>Cadastre um cliente e gere suas primeiras carteiras recomendadas.</p>
+                <a asp-page="../Clientes/Index" class="btn btn-operum">
+                    <i class="fas fa-users"></i> Ver Clientes
+                </a>
+            </div>
+        </div>
+    </div>
+}
+
+<script>
+function deletarCarteira(carteiraId, nomeCarteira) {
+    if (confirm(`Tem certeza que deseja deletar a carteira "${nomeCarteira}"?\n\nEsta ação não pode ser desfeita.`)) {
+        const button = event.target.closest('button');
+        const originalText = button.innerHTML;
+        
+        // Mostrar loading
+        button.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Deletando...';
+        button.disabled = true;
+        
+        fetch(`/api/carteiras/${carteiraId}`, {
+            method: 'DELETE',
+            headers: {
+                'Content-Type': 'application/json'
+            }
+        })
+        .then(response => {
+            if (response.ok) {
+                // Sucesso - remover o card da tela
+                const card = button.closest('.col-md-6');
+                card.style.opacity = '0.5';
+                card.style.transform = 'scale(0.95)';
+                
+                setTimeout(() => {
+                    card.remove();
+                    
+                    // Verificar se ainda há carteiras
+                    const remainingCards = document.querySelectorAll('.col-md-6').length;
+                    if (remainingCards === 0) {
+                        location.reload(); // Recarregar para mostrar mensagem "nenhuma carteira"
+                    }
+                }, 300);
+                
+                // Mostrar mensagem de sucesso
+                showAlert('success', `Carteira "${nomeCarteira}" deletada com sucesso!`);
+            } else {
+                throw new Error('Erro ao deletar carteira');
+            }
+        })
+        .catch(error => {
+            console.error('Erro:', error);
+            showAlert('danger', 'Erro ao deletar a carteira. Tente novamente.');
+            
+            // Restaurar botão
+            button.innerHTML = originalText;
+            button.disabled = false;
+        });
+    }
+}
+
+function showAlert(type, message) {
+    const alertDiv = document.createElement('div');
+    alertDiv.className = `alert alert-${type} alert-dismissible fade show position-fixed`;
+    alertDiv.style.cssText = 'top: 20px; right: 20px; z-index: 1050; min-width: 300px;';
+    alertDiv.innerHTML = `
+        ${message}
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    `;
+    
+    document.body.appendChild(alertDiv);
+    
+    // Auto remover após 5 segundos
+    setTimeout(() => {
+        if (alertDiv.parentNode) {
+            alertDiv.remove();
+        }
+    }, 5000);
+}
+</script>
+
+<style>
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+</style>

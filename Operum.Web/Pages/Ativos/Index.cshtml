@@ -1,0 +1,296 @@
+@page
+@model Operum.Web.Pages.Ativos.IndexModel
+@{
+    ViewData["Title"] = "Ativos";
+}
+
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="text-operum">
+                <i class="fas fa-coins"></i> Universo de Ativos
+            </h2>
+            <div>
+                <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#importModal">
+                    <i class="fas fa-upload"></i> Importar JSON
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.Ativos.Any())
+{
+    <div class="row mb-3">
+        <div class="col-md-6">
+            <div class="input-group">
+                <span class="input-group-text"><i class="fas fa-search"></i></span>
+                <input type="text" class="form-control" id="searchInput" placeholder="Buscar por ticker ou nome...">
+            </div>
+        </div>
+        <div class="col-md-6">
+            <select class="form-select" id="classFilter">
+                <option value="">Todas as classes</option>
+                <option value="RendaFixa">Renda Fixa</option>
+                <option value="RendaVariavel">Renda Variável</option>
+                <option value="Fundo">Fundos</option>
+                <option value="Internacional">Internacional</option>
+                <option value="Criptomoeda">Criptomoedas</option>
+                <option value="Commodities">Commodities</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover" id="ativosTable">
+                            <thead>
+                                <tr>
+                                    <th>Ticker</th>
+                                    <th>Nome</th>
+                                    <th>Classe</th>
+                                    <th>Risco</th>
+                                    <th>Liquidez</th>
+                                    <th>Índice de Referência</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var ativo in Model.Ativos)
+                                {
+                                    <tr data-classe="@ativo.Classe" data-search="@ativo.Ticker.ToLower() @ativo.Nome.ToLower()">
+                                        <td><strong>@ativo.Ticker</strong></td>
+                                        <td>@ativo.Nome</td>
+                                        <td>
+                                            <span class="badge bg-@GetClasseBadgeColor(ativo.Classe.ToString())">
+                                                @ativo.Classe
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                <span class="badge bg-@(ativo.Risco <= 30 ? "success" : ativo.Risco <= 70 ? "warning" : "danger") me-2">
+                                                    @ativo.Risco
+                                                </span>
+                                                <div class="progress flex-grow-1" style="height: 6px; width: 60px;">
+                                                    <div class="progress-bar bg-@(ativo.Risco <= 30 ? "success" : ativo.Risco <= 70 ? "warning" : "danger")" 
+                                                         role="progressbar" 
+                                                         style="width: @ativo.Risco%" 
+                                                         aria-valuenow="@ativo.Risco" 
+                                                         aria-valuemin="0" 
+                                                         aria-valuemax="100"></div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            @if (ativo.LiquidezDias == 0)
+                                            {
+                                                <span class="badge bg-success">D+0</span>
+                                            }
+                                            else if (ativo.LiquidezDias <= 7)
+                                            {
+                                                <span class="badge bg-info">D+@ativo.LiquidezDias</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-warning text-dark">D+@ativo.LiquidezDias</span>
+                                            }
+                                        </td>
+                                        <td>@ativo.IndiceReferencia</td>
+                                        <td>
+                                            @if (ativo.IsAtivo)
+                                            {
+                                                <span class="badge bg-success">Ativo</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-secondary">Inativo</span>
+                                            }
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-3">
+        <div class="col-12">
+            <div class="alert alert-info">
+                <h6><i class="fas fa-chart-bar"></i> Estatísticas do Universo</h6>
+                <div class="row">
+                    <div class="col-md-3">
+                        <strong>Total de Ativos:</strong> @Model.Ativos.Count()
+                    </div>
+                    <div class="col-md-3">
+                        <strong>Ativos:</strong> @Model.Ativos.Count(a => a.IsAtivo)
+                    </div>
+                    <div class="col-md-3">
+                        <strong>Risco Médio:</strong> @Model.Ativos.Average(a => a.Risco).ToString("F1")
+                    </div>
+                    <div class="col-md-3">
+                        <strong>Classes:</strong> @Model.Ativos.Select(a => a.Classe).Distinct().Count()
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="row">
+        <div class="col-12">
+            <div class="alert alert-warning text-center">
+                <i class="fas fa-exclamation-triangle fa-2x mb-3"></i>
+                <h4>Nenhum ativo encontrado</h4>
+                <p>Importe ativos via JSON para começar a usar o sistema.</p>
+                <button type="button" class="btn btn-operum" data-bs-toggle="modal" data-bs-target="#importModal">
+                    <i class="fas fa-upload"></i> Importar Ativos
+                </button>
+            </div>
+        </div>
+    </div>
+}
+
+<!-- Modal de Import -->
+<div class="modal fade" id="importModal" tabindex="-1" aria-labelledby="importModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="importModalLabel">
+                    <i class="fas fa-upload"></i> Importar Ativos (JSON)
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="alert alert-info">
+                    <h6>Formato Esperado:</h6>
+                    <pre><code>[
+  {
+    "ticker": "PETR4",
+    "nome": "Petrobras ON",
+    "classe": "RendaVariavel",
+    "risco": 70,
+    "liquidezDias": 0,
+    "indiceReferencia": "IBOVESPA"
+  }
+]</code></pre>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="jsonInput" class="form-label">Cole o JSON dos ativos:</label>
+                    <textarea class="form-control" id="jsonInput" rows="10" placeholder="Cole aqui o JSON com os ativos..."></textarea>
+                </div>
+                
+                <div class="mb-3">
+                    <a href="/exemplos/ativos.json" target="_blank" class="btn btn-outline-info btn-sm">
+                        <i class="fas fa-download"></i> Baixar Exemplo
+                    </a>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button type="button" class="btn btn-operum" id="importBtn">
+                    <i class="fas fa-upload"></i> Importar Ativos
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@functions {
+    string GetClasseBadgeColor(string classe)
+    {
+        return classe switch
+        {
+            "RendaFixa" => "success",
+            "RendaVariavel" => "primary",
+            "Fundo" => "info",
+            "Internacional" => "warning",
+            "Criptomoeda" => "danger",
+            "Commodities" => "secondary",
+            _ => "dark"
+        };
+    }
+}
+
+@section Scripts {
+    <script>
+        // Filtros de busca
+        document.getElementById('searchInput').addEventListener('input', function() {
+            filterTable();
+        });
+        
+        document.getElementById('classFilter').addEventListener('change', function() {
+            filterTable();
+        });
+        
+        function filterTable() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            const classFilter = document.getElementById('classFilter').value;
+            const rows = document.querySelectorAll('#ativosTable tbody tr');
+            
+            rows.forEach(row => {
+                const searchData = row.getAttribute('data-search');
+                const classe = row.getAttribute('data-classe');
+                
+                const matchesSearch = searchData.includes(searchTerm);
+                const matchesClass = !classFilter || classe === classFilter;
+                
+                row.style.display = matchesSearch && matchesClass ? '' : 'none';
+            });
+        }
+        
+        // Import de ativos
+        document.getElementById('importBtn').addEventListener('click', async function() {
+            const jsonInput = document.getElementById('jsonInput').value;
+            
+            if (!jsonInput.trim()) {
+                alert('Por favor, cole o JSON dos ativos.');
+                return;
+            }
+            
+            try {
+                console.log('JSON a ser enviado:', jsonInput);
+                const data = JSON.parse(jsonInput);
+                console.log('Dados parseados:', data);
+                
+                this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Importando...';
+                this.disabled = true;
+                
+                const response = await fetch('/api/ativos/import', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                });
+                
+                console.log('Response status:', response.status);
+                const result = await response.json();
+                console.log('Result:', result);
+                
+                if (response.ok) {
+                    alert(`Import concluído!\nSucessos: ${result.sucessos}\nErros: ${result.erros}\n\nDetalhes dos erros: ${result.errosDetalhes.join(', ')}`);
+                    if (result.sucessos > 0) {
+                        location.reload();
+                    }
+                } else {
+                    alert('Erro no import: ' + JSON.stringify(result));
+                }
+                
+            } catch (error) {
+                console.error('Erro:', error);
+                alert('Erro ao processar JSON: ' + error.message);
+            } finally {
+                this.innerHTML = '<i class="fas fa-upload"></i> Importar Ativos';
+                this.disabled = false;
+            }
+        });
+    </script>
+}

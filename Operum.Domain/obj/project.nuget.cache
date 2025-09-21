@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "7i7IcuytlCg=",
+  "success": true,
+  "projectFilePath": "D:\\Personal\\Estudos\\Fiap\\Aulas\\3-ano\\1 - challenge\\1-sp3\\c-sharp-sp3\\Operum.Domain\\Operum.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tomaz\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
